@@ -1,0 +1,17 @@
+.env
+.venv/
+build/
+dist/
+*.egg-info/
+__pycache__/
+cases/*
+!cases/mlns-profile/
+datasets/
+reports/*
+!reports/traffic-1k-test/
+.hexbench-state*/
+.claude/
+
+open-source-sisr-routing/
+.kilo
+solvers/registered.json
